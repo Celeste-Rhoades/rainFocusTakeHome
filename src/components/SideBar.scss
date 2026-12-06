@@ -1,0 +1,49 @@
+@use "../styles/variables" as *;
+
+.sidebar {
+  width: $sidebar-width;
+  flex-shrink: 0;
+  padding: $space-sm 6.5px; // I did 6.5 because figma didnt take into account 1px for each border
+  border-right: $border-width solid $color-page-border;
+  border-left: $border-width solid $color-page-border;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar-logos {
+  img {
+    width: $sidebar-icon-size;
+    height: $sidebar-icon-size;
+  }
+}
+
+.rf-logo {
+  padding: $space-xs 0 $space-lg $space-sm;
+}
+
+.event-logo-small {
+  padding: $space-xxs $space-xs $space-xs;
+
+  img {
+    border-radius: $radius-sm;
+  }
+}
+
+.nav-user {
+  padding: $space-xxs $space-xs;
+  border-radius: $radius-md;
+}
+
+.nav-user-initials {
+  width: $sidebar-icon-size;
+  height: $sidebar-icon-size;
+  border-radius: $radius-round;
+  background-color: $color-fl-badge;
+  color: $color-text-white;
+  font-size: $font-size-fl-initials;
+  line-height: $line-height-fl-initials;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

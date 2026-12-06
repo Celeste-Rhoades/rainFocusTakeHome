@@ -1,0 +1,17 @@
+@use "sass:map";
+
+// desktop first, these kick in as the screen gets smaller
+$breakpoints: (
+  tablet: 1023px,
+  mobile: 767px,
+);
+// checks the breakpoints and throws an error if typo or not found
+@mixin breakpoint($name) {
+  @if map.has-key($breakpoints, $name) {
+    @media (max-width: map.get($breakpoints, $name)) {
+      @content;
+    }
+  } @else {
+    @error "Unknown breakpoint: #{$name}. Use tablet or mobile.";
+  }
+}

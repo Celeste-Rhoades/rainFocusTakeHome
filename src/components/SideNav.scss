@@ -1,0 +1,74 @@
+@use "../styles/variables" as *;
+
+.sidenav {
+  width: $sidenav-width;
+  flex-shrink: 0;
+  padding: $space-sm $space-xs;
+  border-right: $border-width solid $color-page-border;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidenav-header {
+  padding: $space-xs $space-xs $space-sm;
+  color: $color-text-header;
+  font-size: $font-size-sidenav-header;
+  line-height: $line-height-sidenav-header;
+  font-weight: $font-weight-semibold;
+}
+
+.sidenav-details {
+  padding: 0 $space-xs $space-sm;
+  color: $color-sidenav-details;
+  font-size: $font-size-sidenav-details;
+  line-height: $line-height-sidenav-details;
+  font-weight: $font-weight-medium;
+}
+
+.sidenav-search-container {
+  padding: 0 $space-xs $space-sm;
+}
+
+.sidenav-search {
+  display: flex;
+  align-items: center;
+  gap: $space-xxs;
+  height: 24px;
+  padding: $space-xxs;
+  background-color: $color-search-background;
+  border-radius: $radius-sm;
+
+  &:focus-within {
+    outline: 2px solid $color-brand-primary;
+  }
+
+  img {
+    width: 16px;
+    height: 16px;
+    padding: 2px; // SVG is 12px in a 16px frame, so 2px on each side centers it
+  }
+}
+
+.sidenav-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  font-size: $font-size-search-placeholder;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-search-placeholder;
+  color: $color-search-icon-and-text;
+  outline: none;
+
+  &::placeholder {
+    color: $color-search-icon-and-text;
+    opacity: 1;
+  }
+}
+
+.sidenav-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}

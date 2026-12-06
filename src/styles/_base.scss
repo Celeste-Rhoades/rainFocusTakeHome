@@ -1,0 +1,39 @@
+@use "variables" as *;
+
+// border-box so sizes include padding, same as figma measures
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-family-inter;
+  color: $color-text-body;
+  font-size: $font-size-body-text;
+  line-height: $line-height-body-text;
+  background-color: $color-page-surface;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+// keeps images from overflowing their container on smaller screens
+img {
+  display: block;
+  max-width: 100%;
+}
+
+// buttons don't use the page font by default, this makes them match
+button,
+input {
+  font: inherit;
+}

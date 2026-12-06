@@ -1,0 +1,40 @@
+@use "../styles/variables" as *;
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: $space-xxl;
+  padding: $space-xxl $space-xxxl;
+}
+
+.event-header {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-md;
+}
+
+.event-header-text {
+  flex: 1;
+}
+
+.event-header-logo {
+  width: $event-logo-size;
+  height: $event-logo-size;
+  border-radius: $radius-md;
+}
+
+.event-header-title {
+}
+
+.event-header-details {
+}
+
+.setup-intro {
+}
+
+.setup-intro-title {
+}
+
+.setup-intro-text {
+}

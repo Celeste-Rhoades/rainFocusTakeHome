@@ -1,0 +1,93 @@
+// colors
+$color-text-body: #393551;
+$color-text-header: #222222;
+$color-brand-primary: #5c00dc;
+$color-active-nav-background: rgba($color-brand-primary, 0.08);
+$color-page-surface: #ffffff;
+$color-page-border: #cbc6de;
+$color-sidenav-nav-text: #767676;
+$color-nav-circle-inactive: #767676;
+$color-fl-badge: #444444;
+$color-search-icon-and-text: #777777;
+$color-search-background: #f5f5f5;
+$color-sidenav-details: #000000;
+$color-add-workflow: #222222;
+$color-text-white: #ffffff;
+
+// font families
+$font-family-inter:
+  "Inter Variable",
+  -apple-system,
+  BlinkMacSystemFont,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+  Arial,
+  sans-serif;
+
+// font size
+$font-size-page-title: 32px;
+$font-size-section-heading: 24px;
+$font-size-module-heading: 20px;
+$font-size-body-text: 16px;
+$font-size-step-label: 14px;
+$font-size-button-text: 14px;
+$font-size-sidenav-header: 14px;
+$font-size-nav: 14px;
+$font-size-nav-sub-items: 14px;
+$font-size-card-titles: 13px;
+$font-size-card-descriptions: 12px;
+$font-size-add-workflow: 12px;
+$font-size-fl-initials: 16px;
+$font-size-sidenav-details: 10px;
+$font-size-search-placeholder: 10px;
+
+// font weight
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// line height
+$line-height-page-title: 39px;
+$line-height-section-heading: 29px;
+$line-height-module-heading: 24px;
+$line-height-body-text: 24px;
+$line-height-step-label: 17px;
+$line-height-button-text: 17px;
+$line-height-sidenav-header: 18.2px;
+$line-height-nav: 18px;
+$line-height-nav-sub-items: 14px;
+$line-height-card-titles: 16px;
+$line-height-card-descriptions: 15px;
+$line-height-add-workflow: 15px;
+$line-height-fl-initials: 18.2px;
+$line-height-sidenav-details: 18.2px;
+$line-height-search-placeholder: 10px;
+$line-height-nav: 18.2px;
+
+// spacing
+$space-xxs: 4px;
+$space-xs: 8px;
+$space-sm: 12px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-xxl: 40px;
+$space-xxxl: 48px;
+
+// radius
+$radius-sm: 4px; // (cards, button, search box)
+$radius-md: 8px; // (nav rows, FL badge wrapper)
+$radius-round: 50%; // (nav circles, FL circle)
+
+// border
+$border-width: 1px; // (cards, rail, nav and the divider)
+
+// layout
+$sidebar-width: 63px;
+$sidenav-width: 215px;
+$sidebar-icon-size: 32px;
+$nav-circle-size: 24px;
+$event-logo-size: 95px;
