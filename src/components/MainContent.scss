@@ -14,27 +14,129 @@
   gap: $space-md;
 }
 
-.event-header-text {
-  flex: 1;
-}
-
 .event-header-logo {
   width: $event-logo-size;
   height: $event-logo-size;
   border-radius: $radius-md;
+  flex-shrink: 0;
+}
+
+.event-header-text {
+  flex: 1;
 }
 
 .event-header-title {
+  font-size: $font-size-page-title;
+  line-height: $line-height-page-title;
+  font-weight: $font-weight-light;
+  color: $color-text-header;
 }
 
 .event-header-details {
+  font-size: $font-size-body-text;
+  line-height: $line-height-body-text;
+  color: $color-text-body;
+}
+
+.event-header-button {
+  padding: $space-xs $space-md;
+  background-color: $color-brand-primary;
+  color: $color-text-white;
+  border: none;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  font-size: $font-size-button-text;
+  line-height: $line-height-button-text;
+  font-weight: $font-weight-bold;
 }
 
 .setup-intro {
+  display: flex;
+  flex-direction: column;
+  gap: $space-md;
 }
 
 .setup-intro-title {
+  font-size: $font-size-section-heading;
+  line-height: $line-height-section-heading;
+  font-weight: $font-weight-semibold;
+  color: $color-text-header;
 }
 
-.setup-intro-text {
+.module {
+  border-top: $border-width solid $color-page-border;
+  padding-top: $space-lg;
+  display: flex;
+  flex-direction: column;
+  gap: $space-lg;
+}
+
+.module-header {
+  display: flex;
+  align-items: center;
+  gap: $space-lg;
+
+  img {
+    width: $module-icon-size;
+    height: $module-icon-size;
+  }
+}
+
+.module-title {
+  font-size: $font-size-module-heading;
+  line-height: $line-height-module-heading;
+  font-weight: $font-weight-semibold;
+  color: $color-text-header;
+}
+
+.module-step {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+}
+
+.module-step-label {
+  font-size: $font-size-step-label;
+  line-height: $line-height-step-label;
+  font-weight: $font-weight-regular;
+  color: $color-step-label-text;
+
+  strong {
+    color: $color-text-header;
+    font-weight: $font-weight-bold;
+  }
+}
+
+.settings-card {
+  display: flex;
+  gap: $space-xl;
+  padding: $space-md $space-lg;
+  border: $border-width solid $color-page-border;
+  border-radius: $radius-sm;
+  min-height: $workflow-card-min-height;
+  margin: 0;
+  align-items: flex-start;
+}
+
+.settings-item {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xxs;
+  padding: $space-xs;
+  width: $settings-item-width;
+}
+
+.settings-item-title {
+  font-size: $font-size-card-titles;
+  line-height: $line-height-card-titles;
+  font-weight: $font-weight-bold;
+  color: $color-text-header;
+}
+
+.settings-item-description {
+  font-size: $font-size-card-descriptions;
+  line-height: $line-height-card-descriptions;
+  font-weight: $font-weight-regular;
+  color: $color-text-body;
+  margin: 0;
 }
