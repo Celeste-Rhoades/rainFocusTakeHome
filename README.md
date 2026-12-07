@@ -1,16 +1,47 @@
-# React + Vite
+# RainFocus UI Challenge – Celeste Rhoades
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My build of the RainFocus UI challenge: the Event Setup Guide page in React and SCSS, matched to the Figma design.
 
-Currently, two official plugins are available:
+## View the build
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Open `build/index.html` directly in a browser. No install needed.
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npm install
+npm run dev
 
-## Expanding the ESLint configuration
+To rebuild: `npm run build` (outputs to `build/`).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live demo
+
+https://codesandbox.io/p/devbox/strange-sammet-3xhd9x?workspaceId=ws_5dATvhkoibeDppuSAQrL7z
+
+## Tech
+
+- React + Vite (JavaScript)
+- SCSS only — no UI or CSS libraries
+- Inter, self-hosted through @fontsource so it works offline
+- vite-plugin-singlefile: [why — browsers block module scripts on file://, so this inlines everything into one HTML file that opens directly]
+
+## Decisions
+
+- [Variables named by role, values pulled from Figma's panels]
+- [Desktop-first breakpoints with a mixin: tablet 1023, mobile 767]
+- [Data-driven components: nav, settings, workflow cards]
+- [Accessibility: semantic HTML, heading outline, aria-current, aria-expanded, alt="" on decorative images]
+- [Responsive: nav becomes a drawer on tablet, rail becomes a top bar on mobile]
+- [FL badge and nav circles built in CSS instead of images]
+
+## Hidden design elements
+
+- [4th settings column, "Show all", the add card's title, and two Attendee Calendar cards are in the DOM with the hidden attribute]
+- [Spacer cards in Step 2 replaced by CSS grid]
+
+## Notes for the designer
+
+- [A few stray Open Sans layers — built in Inter for consistency]
+- ["they've register" typo — kept as designed]
+- [Hidden add-card title layer is named "Add new" but its text is "Attendee Portal"]
+- [Hidden calendar card descriptions use #222222 instead of #393551]
+- [No mobile design — headings step down one level in the type scale]
