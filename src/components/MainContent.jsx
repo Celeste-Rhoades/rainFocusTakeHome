@@ -37,35 +37,46 @@ const MainContent = () => {
             <strong>Step 1:</strong> Base settings.
           </h4>
           <dl className="settings-card">
-            {baseSettings
-              .filter(setting => setting.visible)
-              .map(setting => (
-                <div className="settings-item" key={setting.id}>
-                  <dt className="settings-item-title">{setting.label}</dt>
-                  <dd className="settings-item-description">
-                    {setting.description}
-                  </dd>
-                </div>
-              ))}
+            {baseSettings.map(setting => (
+              <div
+                className="settings-item"
+                key={setting.id}
+                hidden={!setting.visible}
+              >
+                <dt className="settings-item-title">{setting.label}</dt>
+                <dd className="settings-item-description">
+                  {setting.description}
+                </dd>
+              </div>
+            ))}
           </dl>
         </div>
         <div className="module-step">
-          <h4 className="module-step-label">
-            <strong>Step 2:</strong> Build registration workflows.
-          </h4>
+          <div className="module-step-header">
+            <h4 className="module-step-label">
+              <strong>Step 2:</strong> Build registration workflows.
+            </h4>
+            <button type="button" className="module-step-show-all" hidden>
+              Show all
+            </button>
+          </div>
           <div className="workflow-grid">
-            {registrationWorkflows
-              .filter(workflow => workflow.visible)
-              .map(workflow => (
-                <WorkflowCard
-                  key={workflow.id}
-                  icon={workflow.icon}
-                  title={workflow.title}
-                  description={workflow.description}
-                />
-              ))}
+            {registrationWorkflows.map(workflow => (
+              <WorkflowCard
+                key={workflow.id}
+                icon={workflow.icon}
+                title={workflow.title}
+                description={workflow.description}
+                hidden={!workflow.visible}
+              />
+            ))}
             <button type="button" className="workflow-card workflow-card--add">
-              <img src={plusCircleIcon} alt="" />
+              <div className="workflow-card-header">
+                <img src={plusCircleIcon} alt="" />
+                <span className="workflow-card-add-title" hidden>
+                  Attendee Portal
+                </span>
+              </div>
               <span className="workflow-card-add-text">
                 Add Registration Workflow
               </span>
@@ -77,16 +88,15 @@ const MainContent = () => {
             <strong>Step 3:</strong> Design post-registration experiences.
           </h4>
           <div className="workflow-grid">
-            {portalExperiences
-              .filter(experience => experience.visible)
-              .map(experience => (
-                <WorkflowCard
-                  key={experience.id}
-                  icon={experience.icon}
-                  title={experience.title}
-                  description={experience.description}
-                />
-              ))}
+            {portalExperiences.map(experience => (
+              <WorkflowCard
+                key={experience.id}
+                icon={experience.icon}
+                title={experience.title}
+                description={experience.description}
+                hidden={!experience.visible}
+              />
+            ))}
           </div>
         </div>
       </section>

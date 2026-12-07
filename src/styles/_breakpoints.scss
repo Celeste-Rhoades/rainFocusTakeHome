@@ -5,6 +5,7 @@ $breakpoints: (
   tablet: 1023px,
   mobile: 767px,
 );
+
 // checks the breakpoints and throws an error if typo or not found
 @mixin breakpoint($name) {
   @if map.has-key($breakpoints, $name) {

@@ -1,14 +1,37 @@
 @use "../styles/variables" as *;
+@use "../styles/breakpoints" as *;
 
 .sidebar {
   width: $sidebar-width;
   flex-shrink: 0;
-  padding: $space-sm 6.5px; // I did 6.5 because figma didnt take into account 1px for each border
+  padding: $space-sm 6.5px; // I did 6.5 because figma strokes dont take up space but borders do
   border-right: $border-width solid $color-page-border;
   border-left: $border-width solid $color-page-border;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  background-color: $color-page-surface;
+
+  @include breakpoint(tablet) {
+    position: relative;
+    z-index: 25;
+  }
+
+  @include breakpoint(mobile) {
+    width: 100%;
+    height: $mobile-bar-height;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: $space-xs;
+    padding: $space-xs $space-md $space-xs $space-xxs; // I adjusted the space to left 4px because it centered the menu on mobile between edge and icon
+    border-left: none;
+    border-right: none;
+    border-bottom: $border-width solid $color-page-border;
+    position: sticky;
+    top: 0;
+    background-color: $color-page-surface;
+  }
 }
 
 .sidebar-logos {
@@ -16,10 +39,19 @@
     width: $sidebar-icon-size;
     height: $sidebar-icon-size;
   }
+
+  @include breakpoint(mobile) {
+    display: flex;
+    align-items: center;
+  }
 }
 
 .rf-logo {
   padding: $space-xs 0 $space-lg $space-sm;
+
+  @include breakpoint(mobile) {
+    padding: $space-xxs;
+  }
 }
 
 .event-logo-small {
@@ -28,11 +60,19 @@
   img {
     border-radius: $radius-sm;
   }
+
+  @include breakpoint(mobile) {
+    padding: $space-xxs;
+  }
 }
 
 .nav-user {
   padding: $space-xxs $space-xs;
   border-radius: $radius-md;
+
+  @include breakpoint(mobile) {
+    margin-left: auto;
+  }
 }
 
 .nav-user-initials {
@@ -46,4 +86,48 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.sidebar-menu-button {
+  display: none;
+
+  @include breakpoint(tablet) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $space-xxs;
+    width: 48px; // match the FL wrapper
+    height: 40px; // match the FL wrapper
+    background: none;
+    border: none;
+    border-radius: $radius-md;
+    cursor: pointer;
+  }
+}
+
+.sidebar-menu-bar {
+  display: block;
+  width: $menu-bar-width;
+  height: $menu-bar-height;
+  background-color: $color-text-header;
+  border-radius: $menu-bar-height;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+// turns the hamburger menu to an x for close more intuitive for the user
+.sidebar-menu-button[aria-expanded="true"] {
+  .sidebar-menu-bar:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .sidebar-menu-bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .sidebar-menu-bar:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
 }

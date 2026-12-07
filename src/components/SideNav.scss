@@ -1,4 +1,5 @@
 @use "../styles/variables" as *;
+@use "../styles/breakpoints" as *;
 
 .sidenav {
   width: $sidenav-width;
@@ -7,6 +8,29 @@
   border-right: $border-width solid $color-page-border;
   display: flex;
   flex-direction: column;
+
+  @include breakpoint(tablet) {
+    display: none;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: $sidebar-width;
+    z-index: 20;
+    background-color: $color-page-surface;
+    overflow-y: auto;
+    box-shadow: 4px 0 16px rgba($color-text-header, 0.12);
+  }
+
+  &--open {
+    @include breakpoint(tablet) {
+      display: flex;
+    }
+  }
+
+  @include breakpoint(mobile) {
+    top: $mobile-bar-height;
+    left: 0;
+  }
 }
 
 .sidenav-header {

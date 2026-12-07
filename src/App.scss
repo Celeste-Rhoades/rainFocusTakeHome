@@ -1,4 +1,23 @@
+@use "./styles/variables" as *;
+@use "./styles/breakpoints" as *;
+
 .app {
   display: flex;
   min-height: 100vh;
+
+  @include breakpoint(mobile) {
+    flex-direction: column;
+  }
+}
+
+.nav-backdrop {
+  display: none;
+
+  @include breakpoint(tablet) {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 15;
+    background-color: rgba($color-text-header, 0.2);
+  }
 }

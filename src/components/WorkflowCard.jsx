@@ -1,8 +1,8 @@
 import "./WorkflowCard.scss";
 
-const WorkflowCard = ({ icon, title, description }) => {
+const WorkflowCard = ({ icon, title, description, hidden }) => {
   return (
-    <div className="workflow-card">
+    <div className="workflow-card" hidden={hidden}>
       <div className="workflow-card-header">
         <img src={icon} alt="" />
         <h5 className="workflow-card-title">{title}</h5>

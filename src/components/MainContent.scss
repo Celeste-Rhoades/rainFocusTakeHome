@@ -7,12 +7,25 @@
   flex-direction: column;
   gap: $space-xxl;
   padding: $space-xxl $space-xxxl;
+
+  @include breakpoint(tablet) {
+    padding: $space-xl $space-lg;
+  }
+
+  @include breakpoint(mobile) {
+    padding: $space-lg $space-md;
+    gap: $space-xl;
+  }
 }
 
 .event-header {
   display: flex;
   align-items: flex-start;
   gap: $space-md;
+
+  @include breakpoint(mobile) {
+    flex-wrap: wrap;
+  }
 }
 
 .event-header-logo {
@@ -20,10 +33,20 @@
   height: $event-logo-size;
   border-radius: $radius-md;
   flex-shrink: 0;
+
+  @include breakpoint(mobile) {
+    width: $event-logo-size-mobile;
+    height: $event-logo-size-mobile;
+  }
 }
 
 .event-header-text {
   flex: 1;
+
+  @include breakpoint(mobile) {
+    flex-basis: 100%;
+    order: 3;
+  }
 }
 
 .event-header-title {
@@ -31,6 +54,11 @@
   line-height: $line-height-page-title;
   font-weight: $font-weight-light;
   color: $color-text-header;
+
+  @include breakpoint(mobile) {
+    font-size: $font-size-section-heading;
+    line-height: $line-height-section-heading;
+  }
 }
 
 .event-header-details {
@@ -49,6 +77,10 @@
   font-size: $font-size-button-text;
   line-height: $line-height-button-text;
   font-weight: $font-weight-bold;
+
+  @include breakpoint(mobile) {
+    margin-left: auto;
+  }
 }
 
 .setup-intro {
@@ -62,6 +94,11 @@
   line-height: $line-height-section-heading;
   font-weight: $font-weight-semibold;
   color: $color-text-header;
+
+  @include breakpoint(mobile) {
+    font-size: $font-size-module-heading;
+    line-height: $line-height-module-heading;
+  }
 }
 
 .module {
@@ -117,6 +154,15 @@
   min-height: $workflow-card-min-height;
   margin: 0;
   align-items: flex-start;
+
+  @include breakpoint(tablet) {
+    flex-wrap: wrap;
+  }
+
+  @include breakpoint(mobile) {
+    flex-direction: column;
+    gap: $space-md;
+  }
 }
 
 .settings-item {
@@ -125,6 +171,10 @@
   gap: $space-xxs;
   padding: $space-xs;
   width: $settings-item-width;
+
+  @include breakpoint(mobile) {
+    width: 100%;
+  }
 }
 
 .settings-item-title {
@@ -146,4 +196,33 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: $space-md $space-lg;
+
+  @include breakpoint(tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include breakpoint(mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.module-step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space-md;
+}
+
+.module-step-show-all {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.module-step-show-all {
+  font-size: $font-size-show-all;
+  line-height: $line-height-show-all;
+  font-weight: $font-weight-regular;
+  color: $color-text-header;
 }

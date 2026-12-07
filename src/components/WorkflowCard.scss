@@ -47,3 +47,10 @@
   line-height: $line-height-add-workflow;
   color: $color-add-workflow;
 }
+
+.workflow-card-add-title {
+  font-size: $font-size-card-titles;
+  line-height: $line-height-card-titles;
+  font-weight: $font-weight-bold;
+  color: $color-text-header;
+}

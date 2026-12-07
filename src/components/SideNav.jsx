@@ -4,11 +4,11 @@ import searchIcon from "../assets/search-icon.svg";
 import NavItem from "./NavItem";
 import { navItems } from "../data/navItems";
 
-const SideNav = () => {
+const SideNav = ({ isOpen }) => {
   const [activeItem, setActiveItem] = useState("Attendees");
   const [activeSubItem, setActiveSubItem] = useState(null);
   return (
-    <nav className="sidenav">
+    <nav id="sidenav" className={`sidenav ${isOpen ? "sidenav--open" : ""}`}>
       <p className="sidenav-header">RainFocus Summit</p>
       <p className="sidenav-details">
         Lehi, UT<span aria-hidden="true"> • </span>December 15th

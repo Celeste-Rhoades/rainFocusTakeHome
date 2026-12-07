@@ -1,5 +1,6 @@
 import arrowIcon from "../assets/arrow-icon.svg";
 import laptopIcon from "../assets/laptop-icon.svg";
+import calendarIcon from "../assets/calendar-icon.svg";
 
 export const registrationWorkflows = [
   {
@@ -33,5 +34,21 @@ export const portalExperiences = [
       "Manage the portal that attendees will see after they've register for your event.",
     visible: true,
     id: "portal-1",
+  },
+  {
+    icon: calendarIcon,
+    title: "Attendee Calendar",
+    description:
+      "Manage what the attendee can see on their personal event calendar",
+    visible: false,
+    id: "portal-2",
+  },
+  {
+    icon: calendarIcon,
+    title: "Attendee Calendar",
+    description:
+      "Manage what the attendee can see on their personal event calendar",
+    visible: false,
+    id: "portal-3",
   },
 ];

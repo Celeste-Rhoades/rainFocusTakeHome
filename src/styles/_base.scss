@@ -32,8 +32,12 @@ img {
   max-width: 100%;
 }
 
-// buttons don't use the page font by default, this makes them match
+// buttons and inputs don't use the page font by default, this makes them match
 button,
 input {
   font: inherit;
+}
+
+[hidden] {
+  display: none !important;
 }
