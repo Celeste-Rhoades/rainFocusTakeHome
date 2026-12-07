@@ -38,6 +38,7 @@ input {
   font: inherit;
 }
 
+// This is to hide the items that were hidden in the figma file. !important to have higher specificity
 [hidden] {
   display: none !important;
 }

@@ -11,4 +11,5 @@ const WorkflowCard = ({ icon, title, description, hidden }) => {
     </div>
   );
 };
+
 export default WorkflowCard;

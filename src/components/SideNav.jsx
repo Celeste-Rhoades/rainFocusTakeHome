@@ -21,6 +21,7 @@ const SideNav = ({ isOpen }) => {
             type="search"
             placeholder="Search"
             aria-label="Search"
+            name="search"
           />
         </label>
       </div>
