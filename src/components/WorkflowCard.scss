@@ -1,0 +1,49 @@
+@use "../styles/variables" as *;
+
+.workflow-card {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xxs;
+  padding: $space-lg $space-xl;
+  min-height: $workflow-card-min-height;
+  border: $border-width solid $color-page-border;
+  border-radius: $radius-sm;
+  background-color: $color-page-surface;
+
+  &--add {
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font: inherit;
+  }
+}
+
+.workflow-card-header {
+  display: flex;
+  align-items: center;
+  gap: $space-xs;
+}
+
+.workflow-card img {
+  width: $workflow-icon-size;
+  height: $workflow-icon-size;
+}
+
+.workflow-card-title {
+  font-size: $font-size-card-titles;
+  line-height: $line-height-card-titles;
+  font-weight: $font-weight-bold;
+  color: $color-text-header;
+}
+
+.workflow-card-description {
+  font-size: $font-size-card-descriptions;
+  line-height: $line-height-card-descriptions;
+  color: $color-text-body;
+}
+
+.workflow-card-add-text {
+  font-size: $font-size-add-workflow;
+  line-height: $line-height-add-workflow;
+  color: $color-add-workflow;
+}
