@@ -148,6 +148,7 @@
 
 .settings-card {
   display: flex;
+  flex-wrap: wrap;
   gap: $space-xl;
   padding: $space-md $space-lg;
   border: $border-width solid $color-page-border;
